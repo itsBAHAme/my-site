@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Nexus: Galactic Escape</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div id="hud">
+                <div class="stat-box">
+                    <span class="label">SCORE</span>
+                    <span id="score-val">00000</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">LEVEL</span>
+                    <span id="level-val">1</span>
+                </div>
+                <div id="health-bar-container">
+                    <div id="health-bar"></div>
+                </div>
+            </div>
+
+            <div id="menu-overlay" class="overlay">
+                <div class="glass-panel">
+                    <h1 class="neon-text">NEON NEXUS</h1>
+                    <p class="subtitle">Galaktikadan qochish</p>
+                    <div class="instructions">
+                        <p><b>W, A, S, D</b> — Harakatlanish</p>
+                        <p><b>Click</b> — O'q otish</p>
+                        <p><b>Yashil shar</b> — O'qlarni ko'paytiradi (+1)</p>
+                        <p>Dushman tegsa o'qlar soni kamayadi!</p>
+                    </div>
+                    <button id="start-btn" class="cyber-button">O'YINNI BOSHLASH</button>
+                </div>
+            </div>
+
+            <div id="game-over-overlay" class="overlay hidden">
+                <div class="glass-panel">
+                    <h1 class="neon-text red">GAME OVER</h1>
+                    <div class="final-stats">
+                        <p>Natija: <span id="final-score">0</span></p>
+                    </div>
+                    <button id="restart-btn" class="cyber-button">QAYTADAN BOSHLASH</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
